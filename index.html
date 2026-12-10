@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Rosyyyy!</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h3>✨ SISTER VERSE</h3>
+        <span>ROSY'S B DAYY 👑</span>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="badge">🚨 SPECIAL ANNOUNCEMENT 🚨</div>
+
+        <h1>
+            HAPPY BIRTHDAY
+            <span>ROSYYY</span>
+        </h1>
+
+        <div class="crown">👑</div>
+
+        <h2>Welcome to your birthday universe!</h2>
+
+        <p>
+            One part angel, two parts drama,
+            unlimited legendary energy! 😂
+        </p>
+
+        <button onclick="startSurprise()">
+            OPEN YOUR SURPRISE 🎁
+        </button>
+
+    </section>
+
+
+    <!-- ROAST SECTION -->
+
+    <section class="card" id="roast">
+
+        <h1>🤣 SISTER ROAST MACHINE</h1>
+
+        <p>
+            Ready for some dangerous birthday truth?
+        </p>
+
+        <div class="roast-box">
+
+            <h2 id="roastText">
+                Loading birthday roast...
+            </h2>
+
+        </div>
+
+        <button onclick="getRoast()">
+            ROAST ME AGAIN 😂
+        </button>
+
+    </section>
+
+
+    <!-- CAKE SECTION -->
+
+    <section class="card">
+
+        <h1>🎂 MAKE A WISH</h1>
+
+        <p>Close your eyes and make a beautiful wish!</p>
+
+        <div class="cake" id="cake">
+
+            <div class="flames" id="flames">
+                🔥 🔥 🔥
+            </div>
+
+            <div class="icing"></div>
+
+            <div class="cake-body">
+                HAPPY BIRTHDAY
+            </div>
+
+        </div>
+
+        <button onclick="blowCandles()">
+            BLOW THE CANDLES ✨
+        </button>
+
+        <h2 id="wishMessage"></h2>
+
+    </section>
+
+
+    <!-- PHOTO GALLERY -->
+
+    <section class="card">
+
+        <h1>📸 OUR BEAUTIFUL MEMORIES</h1>
+
+        <p>Choose your favourite pictures!</p>
+
+        <div class="gallery">
+            <label class="photo">
+                <input type="file"
+                       accept="image/*"
+                       onchange="previewImage(event, 0)">
+                <img id="photo0" src="/static/photo1.jpg" alt="photo1">
+                <span id="label0">📷</span>
+            </label>
+
+            <label class="photo">
+                <input type="file"
+                       accept="image/*"
+                       onchange="previewImage(event, 1)">
+                <img id="photo1" src="/static/photo2.jpg" alt="photo2">
+                <span id="label1">💗 </span>
+            </label>
+
+            <label class="photo">
+                <input type="file"
+                       accept="image/*"
+                       onchange="previewImage(event, 2)">
+                <img id="photo2" src="/static/photo3.jpg" alt="photo3">
+                <span id="label2">🌟 </span>
+            </label>
+         </div>
+        </section>
+
+
+    <!-- QUIZ SECTION -->
+
+    <section class="card">
+
+        <h1>🧠 SISTER QUIZ</h1>
+
+        <h2>What is your biggest talent?</h2>
+
+        <div class="quiz">
+
+            <button onclick="answerQuiz(1)">
+                Making fun 😂
+            </button>
+
+            <button onclick="answerQuiz(2)">
+                 handling the whole family😊
+            </button>
+
+            <button onclick="answerQuiz(3)">
+                Being the family queen 👑
+            </button>
+
+        </div>
+
+        <h2 id="quizResult"></h2>
+
+    </section>
+
+
+    <!-- SECRET LETTER -->
+
+    <section class="card letter">
+
+        <h1>💌 A MESSAGE FROM YOUR THAMBII</h1>
+
+        <p>
+          Happyyy birthhday rosyyy,may you always happie
+          with your family,don't think bad about you
+          even if there is next life i will definetly
+          choose you as my sisterrr,thankyou for supporting
+          too much for mee,
+          I may not your best brother but I hope you know that
+          you are my best sisterrr
+
+              thankyou for supporting  me while you 
+              also  have problems inn your life🥰</p>
+
+              <script src="/static/script.js"></script>
+        </body>
+        </html>
